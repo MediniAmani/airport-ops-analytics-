@@ -1,0 +1,2748 @@
+{
+  "type": "FeatureCollection",
+  "name": "airport_authority_atl_network",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.608925,
+          35.039976
+        ]
+      },
+      "properties": {
+        "AirportKey": "ABQ",
+        "AirportName": "Albuquerque International Sunport",
+        "City": "Albuquerque, NM",
+        "State": "NM",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.196215,
+          31.532946
+        ]
+      },
+      "properties": {
+        "AirportKey": "ABY",
+        "AirportName": "Southwest Georgia Regional Airport",
+        "City": "Albany, GA",
+        "State": "GA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.546702,
+          31.325828
+        ]
+      },
+      "properties": {
+        "AirportKey": "AEX",
+        "AirportName": "Alexandria International Airport",
+        "City": "Alexandria, LA",
+        "State": "LA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9645,
+          33.3699
+        ]
+      },
+      "properties": {
+        "AirportKey": "AGS",
+        "AirportName": "Augusta Regional At Bush Field",
+        "City": "Augusta, GA",
+        "State": "GA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.801697,
+          42.748299
+        ]
+      },
+      "properties": {
+        "AirportKey": "ALB",
+        "AirportName": "Albany International Airport",
+        "City": "Albany, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.992561,
+          61.179004
+        ]
+      },
+      "properties": {
+        "AirportKey": "ANC",
+        "AirportName": "Ted Stevens Anchorage International Airport",
+        "City": "Anchorage, AK",
+        "State": "AK",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.869003,
+          39.223202
+        ]
+      },
+      "properties": {
+        "AirportKey": "ASE",
+        "AirportName": "Aspen-Pitkin County Airport (Sardy Field)",
+        "City": "Aspen, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.428101,
+          33.6367
+        ]
+      },
+      "properties": {
+        "AirportKey": "ATL",
+        "AirportName": "Hartsfield Jackson Atlanta International Airport",
+        "City": "Atlanta, GA",
+        "State": "GA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.519,
+          44.258515
+        ]
+      },
+      "properties": {
+        "AirportKey": "ATW",
+        "AirportName": "Appleton International Airport",
+        "City": "Appleton, WI",
+        "State": "WI",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.662015,
+          30.197535
+        ]
+      },
+      "properties": {
+        "AirportKey": "AUS",
+        "AirportName": "Austin Bergstrom International Airport",
+        "City": "Austin, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.541853,
+          35.435488
+        ]
+      },
+      "properties": {
+        "AirportKey": "AVL",
+        "AirportName": "Asheville Regional Airport",
+        "City": "Asheville, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.688016,
+          41.938555
+        ]
+      },
+      "properties": {
+        "AirportKey": "BDL",
+        "AirportName": "Bradley International Airport",
+        "City": "Hartford, CT",
+        "State": "CT",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.826668,
+          44.806364
+        ]
+      },
+      "properties": {
+        "AirportKey": "BGR",
+        "AirportName": "Bangor International Airport",
+        "City": "Bangor, ME",
+        "State": "ME",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.750712,
+          33.562877
+        ]
+      },
+      "properties": {
+        "AirportKey": "BHM",
+        "AirportName": "Birmingham-Shuttlesworth International Airport",
+        "City": "Birmingham, AL",
+        "State": "AL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.915901,
+          40.4771
+        ]
+      },
+      "properties": {
+        "AirportKey": "BMI",
+        "AirportName": "Central Illinois Regional Airport at Bloomington-Normal",
+        "City": "Bloomington/Normal, IL",
+        "State": "IL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.6782,
+          36.1245
+        ]
+      },
+      "properties": {
+        "AirportKey": "BNA",
+        "AirportName": "Nashville International Airport",
+        "City": "Nashville, TN",
+        "State": "TN",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.223,
+          43.5644
+        ]
+      },
+      "properties": {
+        "AirportKey": "BOI",
+        "AirportName": "Boise Air Terminal/Gowen Field",
+        "City": "Boise, ID",
+        "State": "ID",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0079,
+          42.36197
+        ]
+      },
+      "properties": {
+        "AirportKey": "BOS",
+        "AirportName": "Boston Logan International Airport",
+        "City": "Boston, MA",
+        "State": "MA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.149597,
+          30.533199
+        ]
+      },
+      "properties": {
+        "AirportKey": "BTR",
+        "AirportName": "Baton Rouge Metropolitan Airport",
+        "City": "Baton Rouge, LA",
+        "State": "LA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.153297,
+          44.471901
+        ]
+      },
+      "properties": {
+        "AirportKey": "BTV",
+        "AirportName": "Patrick Leahy Burlington International Airport",
+        "City": "Burlington, VT",
+        "State": "VT",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.732201,
+          42.940498
+        ]
+      },
+      "properties": {
+        "AirportKey": "BUF",
+        "AirportName": "Buffalo Niagara International Airport",
+        "City": "Buffalo, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.35805,
+          34.202834
+        ]
+      },
+      "properties": {
+        "AirportKey": "BUR",
+        "AirportName": "Hollywood Burbank/Bob Hope Airport",
+        "City": "Burbank, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.668297,
+          39.1754
+        ]
+      },
+      "properties": {
+        "AirportKey": "BWI",
+        "AirportName": "Baltimore/Washington International Thurgood Marshall Airport",
+        "City": "Baltimore, MD",
+        "State": "MD",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.153711,
+          45.778853
+        ]
+      },
+      "properties": {
+        "AirportKey": "BZN",
+        "AirportName": "Bozeman Yellowstone International Airport",
+        "City": "Bozeman, MT",
+        "State": "MT",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.123022,
+          33.938172
+        ]
+      },
+      "properties": {
+        "AirportKey": "CAE",
+        "AirportName": "Columbia Metropolitan Airport",
+        "City": "Columbia, SC",
+        "State": "SC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.203796,
+          35.035301
+        ]
+      },
+      "properties": {
+        "AirportKey": "CHA",
+        "AirportName": "Chattanooga Metropolitan Airport (Lovell Field)",
+        "City": "Chattanooga, TN",
+        "State": "TN",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4529037475586,
+          38.13859939575195
+        ]
+      },
+      "properties": {
+        "AirportKey": "CHO",
+        "AirportName": "Charlottesville Albemarle Airport",
+        "City": "Charlottesville, VA",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.038151,
+          32.896159
+        ]
+      },
+      "properties": {
+        "AirportKey": "CHS",
+        "AirportName": "Charleston International Airport",
+        "City": "Charleston, SC",
+        "State": "SC",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.7108,
+          41.884701
+        ]
+      },
+      "properties": {
+        "AirportKey": "CID",
+        "AirportName": "The Eastern Iowa Airport",
+        "City": "Cedar Rapids/Iowa City, IA",
+        "State": "IA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8498,
+          41.411701
+        ]
+      },
+      "properties": {
+        "AirportKey": "CLE",
+        "AirportName": "Cleveland Hopkins International Airport",
+        "City": "Cleveland, OH",
+        "State": "OH",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.94309997558594,
+          35.2140007019043
+        ]
+      },
+      "properties": {
+        "AirportKey": "CLT",
+        "AirportName": "Charlotte Douglas International Airport",
+        "City": "Charlotte, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.891899,
+          39.998001
+        ]
+      },
+      "properties": {
+        "AirportKey": "CMH",
+        "AirportName": "John Glenn Columbus International Airport",
+        "City": "Columbus, OH",
+        "State": "OH",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.700996,
+          38.805801
+        ]
+      },
+      "properties": {
+        "AirportKey": "COS",
+        "AirportName": "City of Colorado Springs Municipal Airport",
+        "City": "Colorado Springs, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.593201,
+          38.3731
+        ]
+      },
+      "properties": {
+        "AirportKey": "CRW",
+        "AirportName": "Yeager Airport",
+        "City": "Charleston/Dunbar, WV",
+        "State": "WV",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.667801,
+          39.048801
+        ]
+      },
+      "properties": {
+        "AirportKey": "CVG",
+        "AirportName": "Cincinnati Northern Kentucky International Airport",
+        "City": "Cincinnati, OH",
+        "State": "KY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.059464,
+          29.18255
+        ]
+      },
+      "properties": {
+        "AirportKey": "DAB",
+        "AirportName": "Daytona Beach International Airport",
+        "City": "Daytona Beach, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.847653,
+          32.844776
+        ]
+      },
+      "properties": {
+        "AirportKey": "DAL",
+        "AirportName": "Dallas Love Field",
+        "City": "Dallas, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.219398,
+          39.902401
+        ]
+      },
+      "properties": {
+        "AirportKey": "DAY",
+        "AirportName": "James M. Cox Dayton International Airport",
+        "City": "Dayton, OH",
+        "State": "OH",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.037697,
+          38.8521
+        ]
+      },
+      "properties": {
+        "AirportKey": "DCA",
+        "AirportName": "Ronald Reagan Washington National Airport",
+        "City": "Washington, DC",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.673792,
+          39.860027
+        ]
+      },
+      "properties": {
+        "AirportKey": "DEN",
+        "AirportName": "Denver International Airport",
+        "City": "Denver, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.038002,
+          32.896801
+        ]
+      },
+      "properties": {
+        "AirportKey": "DFW",
+        "AirportName": "Dallas Fort Worth International Airport",
+        "City": "Dallas/Fort Worth, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.44960021972656,
+          31.3213005065918
+        ]
+      },
+      "properties": {
+        "AirportKey": "DHN",
+        "AirportName": "Dothan Regional Airport",
+        "City": "Dothan, AL",
+        "State": "AL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.656719,
+          41.534027
+        ]
+      },
+      "properties": {
+        "AirportKey": "DSM",
+        "AirportName": "Des Moines International Airport",
+        "City": "Des Moines, IA",
+        "State": "IA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.353786,
+          42.21377
+        ]
+      },
+      "properties": {
+        "AirportKey": "DTW",
+        "AirportName": "Detroit Metropolitan Wayne County Airport",
+        "City": "Detroit, MI",
+        "State": "MI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.795414,
+          30.357106
+        ]
+      },
+      "properties": {
+        "AirportKey": "ECP",
+        "AirportName": "Northwest Florida Beaches International Airport",
+        "City": "Panama City, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.9179993,
+          39.64260101
+        ]
+      },
+      "properties": {
+        "AirportKey": "EGE",
+        "AirportName": "Eagle County Regional Airport",
+        "City": "Eagle, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.375607,
+          31.809908
+        ]
+      },
+      "properties": {
+        "AirportKey": "ELP",
+        "AirportName": "El Paso International Airport",
+        "City": "El Paso, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.5324020386,
+          38.0369987488
+        ]
+      },
+      "properties": {
+        "AirportKey": "EVV",
+        "AirportName": "Evansville Regional Airport",
+        "City": "Evansville, IN",
+        "State": "IN",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.170545,
+          40.6894
+        ]
+      },
+      "properties": {
+        "AirportKey": "EWR",
+        "AirportName": "Newark Liberty International Airport",
+        "City": "Newark, NJ",
+        "State": "NJ",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.759579,
+          24.556119
+        ]
+      },
+      "properties": {
+        "AirportKey": "EYW",
+        "AirportName": "Key West International Airport",
+        "City": "Key West, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.815804,
+          46.9207
+        ]
+      },
+      "properties": {
+        "AirportKey": "FAR",
+        "AirportName": "Hector International Airport",
+        "City": "Fargo, ND",
+        "State": "ND",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.718018,
+          36.775767
+        ]
+      },
+      "properties": {
+        "AirportKey": "FAT",
+        "AirportName": "Fresno Yosemite International Airport",
+        "City": "Fresno, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.880302,
+          34.991199
+        ]
+      },
+      "properties": {
+        "AirportKey": "FAY",
+        "AirportName": "Fayetteville Regional Airport - Grannis Field",
+        "City": "Fayetteville, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.152702,
+          26.072599
+        ]
+      },
+      "properties": {
+        "AirportKey": "FLL",
+        "AirportName": "Fort Lauderdale Hollywood International Airport",
+        "City": "Fort Lauderdale, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.741152,
+          43.585463
+        ]
+      },
+      "properties": {
+        "AirportKey": "FSD",
+        "AirportName": "Sioux Falls Regional Airport",
+        "City": "Sioux Falls, SD",
+        "State": "SD",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.194465,
+          40.978896
+        ]
+      },
+      "properties": {
+        "AirportKey": "FWA",
+        "AirportName": "Fort Wayne International Airport",
+        "City": "Fort Wayne, IN",
+        "State": "IN",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.533997,
+          47.6199
+        ]
+      },
+      "properties": {
+        "AirportKey": "GEG",
+        "AirportName": "Spokane International Airport",
+        "City": "Spokane, WA",
+        "State": "WA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.529387,
+          39.126663
+        ]
+      },
+      "properties": {
+        "AirportKey": "GJT",
+        "AirportName": "Grand Junction Regional Airport",
+        "City": "Grand Junction, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2717971802,
+          29.6900997162
+        ]
+      },
+      "properties": {
+        "AirportKey": "GNV",
+        "AirportName": "Gainesville Regional Airport",
+        "City": "Gainesville, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.069836,
+          30.405582
+        ]
+      },
+      "properties": {
+        "AirportKey": "GPT",
+        "AirportName": "Gulfport Biloxi International Airport",
+        "City": "Gulfport/Biloxi, MS",
+        "State": "MS",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.130805,
+          44.483459
+        ]
+      },
+      "properties": {
+        "AirportKey": "GRB",
+        "AirportName": "Austin Straubel International Airport",
+        "City": "Green Bay, WI",
+        "State": "WI",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.522797,
+          42.880798
+        ]
+      },
+      "properties": {
+        "AirportKey": "GRR",
+        "AirportName": "Gerald R. Ford International Airport",
+        "City": "Grand Rapids, MI",
+        "State": "MI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.937262,
+          36.09937
+        ]
+      },
+      "properties": {
+        "AirportKey": "GSO",
+        "AirportName": "Piedmont Triad International Airport",
+        "City": "Greensboro/High Point, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.218903,
+          34.895699
+        ]
+      },
+      "properties": {
+        "AirportKey": "GSP",
+        "AirportName": "Greenville-Spartanburg International Airport",
+        "City": "Greer, SC",
+        "State": "SC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.218002,
+          40.481201
+        ]
+      },
+      "properties": {
+        "AirportKey": "HDN",
+        "AirportName": "Yampa Valley Airport",
+        "City": "Hayden, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.697502,
+          32.2244
+        ]
+      },
+      "properties": {
+        "AirportKey": "HHH",
+        "AirportName": "Hilton Head Airport",
+        "City": "Hilton Head, SC",
+        "State": "SC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.92567,
+          21.318387
+        ]
+      },
+      "properties": {
+        "AirportKey": "HNL",
+        "AirportName": "Daniel K. Inouye International Airport",
+        "City": "Honolulu, HI",
+        "State": "HI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.276812,
+          29.645336
+        ]
+      },
+      "properties": {
+        "AirportKey": "HOU",
+        "AirportName": "William P. Hobby Airport",
+        "City": "Houston, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.70760345458984,
+          41.06700134277344
+        ]
+      },
+      "properties": {
+        "AirportKey": "HPN",
+        "AirportName": "Westchester County Airport",
+        "City": "White Plains, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.774378,
+          34.636244
+        ]
+      },
+      "properties": {
+        "AirportKey": "HSV",
+        "AirportName": "Huntsville International Airport",
+        "City": "Huntsville, AL",
+        "State": "AL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.455803,
+          38.9445
+        ]
+      },
+      "properties": {
+        "AirportKey": "IAD",
+        "AirportName": "Washington Dulles International Airport",
+        "City": "Washington, DC",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3414,
+          29.9844
+        ]
+      },
+      "properties": {
+        "AirportKey": "IAH",
+        "AirportName": "George Bush Intercontinental Airport",
+        "City": "Houston, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.428583,
+          37.650314
+        ]
+      },
+      "properties": {
+        "AirportKey": "ICT",
+        "AirportName": "Wichita Dwight D. Eisenhower National Airport",
+        "City": "Wichita, KS",
+        "State": "KS",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.905117,
+          34.272345
+        ]
+      },
+      "properties": {
+        "AirportKey": "ILM",
+        "AirportName": "Wilmington International Airport",
+        "City": "Wilmington, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.294403,
+          39.7173
+        ]
+      },
+      "properties": {
+        "AirportKey": "IND",
+        "AirportName": "Indianapolis International Airport",
+        "City": "Indianapolis, IN",
+        "State": "IN",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.737999,
+          43.6073
+        ]
+      },
+      "properties": {
+        "AirportKey": "JAC",
+        "AirportName": "Jackson Hole Airport",
+        "City": "Jackson, WY",
+        "State": "WY",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.075897,
+          32.311199
+        ]
+      },
+      "properties": {
+        "AirportKey": "JAN",
+        "AirportName": "Jackson-Medgar Wiley Evers International Airport",
+        "City": "Jackson/Vicksburg, MS",
+        "State": "MS",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.687813,
+          30.492469
+        ]
+      },
+      "properties": {
+        "AirportKey": "JAX",
+        "AirportName": "Jacksonville International Airport",
+        "City": "Jacksonville, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.779317,
+          40.639447
+        ]
+      },
+      "properties": {
+        "AirportKey": "JFK",
+        "AirportName": "John F. Kennedy International Airport",
+        "City": "New York, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.151817,
+          36.083361
+        ]
+      },
+      "properties": {
+        "AirportKey": "LAS",
+        "AirportName": "Harry Reid International Airport",
+        "City": "Las Vegas, NV",
+        "State": "NV",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.407997,
+          33.942501
+        ]
+      },
+      "properties": {
+        "AirportKey": "LAX",
+        "AirportName": "Los Angeles International Airport",
+        "City": "Los Angeles, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.606738,
+          38.035066
+        ]
+      },
+      "properties": {
+        "AirportKey": "LEX",
+        "AirportName": "Blue Grass Airport",
+        "City": "Lexington, KY",
+        "State": "KY",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.987602,
+          30.205299
+        ]
+      },
+      "properties": {
+        "AirportKey": "LFT",
+        "AirportName": "Lafayette Regional Airport",
+        "City": "Lafayette, LA",
+        "State": "LA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.872597,
+          40.777199
+        ]
+      },
+      "properties": {
+        "AirportKey": "LGA",
+        "AirportName": "LaGuardia Airport",
+        "City": "New York, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.223591,
+          34.729222
+        ]
+      },
+      "properties": {
+        "AirportKey": "LIT",
+        "AirportName": "Bill & Hillary Clinton National Airport/Adams Field",
+        "City": "Little Rock, AR",
+        "State": "AR",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.713893,
+          39.301699
+        ]
+      },
+      "properties": {
+        "AirportKey": "MCI",
+        "AirportName": "Kansas City International Airport",
+        "City": "Kansas City, MO",
+        "State": "MO",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.30899810791016,
+          28.429399490356445
+        ]
+      },
+      "properties": {
+        "AirportKey": "MCO",
+        "AirportName": "Orlando International Airport",
+        "City": "Orlando, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.762333,
+          40.192838
+        ]
+      },
+      "properties": {
+        "AirportKey": "MDT",
+        "AirportName": "Harrisburg International Airport",
+        "City": "Harrisburg, PA",
+        "State": "PA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.752403,
+          41.785999
+        ]
+      },
+      "properties": {
+        "AirportKey": "MDW",
+        "AirportName": "Chicago Midway International Airport",
+        "City": "Chicago, IL",
+        "State": "IL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.97634,
+          35.043845
+        ]
+      },
+      "properties": {
+        "AirportKey": "MEM",
+        "AirportName": "Memphis International Airport",
+        "City": "Memphis, TN",
+        "State": "TN",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.393997,
+          32.300598
+        ]
+      },
+      "properties": {
+        "AirportKey": "MGM",
+        "AirportName": "Montgomery Regional (Dannelly Field) Airport",
+        "City": "Montgomery, AL",
+        "State": "AL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.289751,
+          25.796011
+        ]
+      },
+      "properties": {
+        "AirportKey": "MIA",
+        "AirportName": "Miami International Airport",
+        "City": "Miami, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.896599,
+          42.947201
+        ]
+      },
+      "properties": {
+        "AirportKey": "MKE",
+        "AirportName": "General Mitchell International Airport",
+        "City": "Milwaukee, WI",
+        "State": "WI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.641088,
+          28.102009
+        ]
+      },
+      "properties": {
+        "AirportKey": "MLB",
+        "AirportName": "Melbourne Orlando International Airport",
+        "City": "Melbourne, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.242798,
+          30.6912
+        ]
+      },
+      "properties": {
+        "AirportKey": "MOB",
+        "AirportName": "Mobile Regional Airport",
+        "City": "Mobile, AL",
+        "State": "AL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.337502,
+          43.1399
+        ]
+      },
+      "properties": {
+        "AirportKey": "MSN",
+        "AirportName": "Dane County Regional Truax Field",
+        "City": "Madison, WI",
+        "State": "WI",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.221741,
+          44.880081
+        ]
+      },
+      "properties": {
+        "AirportKey": "MSP",
+        "AirportName": "Minneapolis\u2013Saint Paul International Airport / Wold\u2013Chamberlain Field",
+        "City": "Minneapolis, MN",
+        "State": "MN",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.264673,
+          29.993401
+        ]
+      },
+      "properties": {
+        "AirportKey": "MSY",
+        "AirportName": "Louis Armstrong New Orleans International Airport",
+        "City": "New Orleans, LA",
+        "State": "LA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.893997,
+          38.5098
+        ]
+      },
+      "properties": {
+        "AirportKey": "MTJ",
+        "AirportName": "Montrose Regional Airport",
+        "City": "Montrose/Delta, CO",
+        "State": "CO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.928299,
+          33.679699
+        ]
+      },
+      "properties": {
+        "AirportKey": "MYR",
+        "AirportName": "Myrtle Beach International Airport",
+        "City": "Myrtle Beach, SC",
+        "State": "SC",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.431837,
+          20.896263
+        ]
+      },
+      "properties": {
+        "AirportKey": "OGG",
+        "AirportName": "Kahului International Airport",
+        "City": "Kahului, HI",
+        "State": "HI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.598248,
+          35.393388
+        ]
+      },
+      "properties": {
+        "AirportKey": "OKC",
+        "AirportName": "OKC Will Rogers World Airport",
+        "City": "Oklahoma City, OK",
+        "State": "OK",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.894096,
+          41.3032
+        ]
+      },
+      "properties": {
+        "AirportKey": "OMA",
+        "AirportName": "Eppley Airfield",
+        "City": "Omaha, NE",
+        "State": "NE",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.600998,
+          34.056
+        ]
+      },
+      "properties": {
+        "AirportKey": "ONT",
+        "AirportName": "Ontario International Airport",
+        "City": "Ontario, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9048,
+          41.9786
+        ]
+      },
+      "properties": {
+        "AirportKey": "ORD",
+        "AirportName": "Chicago O'Hare International Airport",
+        "City": "Chicago, IL",
+        "State": "IL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.201,
+          36.895341
+        ]
+      },
+      "properties": {
+        "AirportKey": "ORF",
+        "AirportName": "Norfolk International Airport",
+        "City": "Norfolk, VA",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.095596,
+          26.683201
+        ]
+      },
+      "properties": {
+        "AirportKey": "PBI",
+        "AirportName": "President Donald J. Trump International Airport",
+        "City": "West Palm Beach/Palm Beach, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.598,
+          45.588699
+        ]
+      },
+      "properties": {
+        "AirportKey": "PDX",
+        "AirportName": "Portland International Airport",
+        "City": "Portland, OR",
+        "State": "OR",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.241096,
+          39.871899
+        ]
+      },
+      "properties": {
+        "AirportKey": "PHL",
+        "AirportName": "Philadelphia International Airport",
+        "City": "Philadelphia, PA",
+        "State": "PA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005905,
+          33.435302
+        ]
+      },
+      "properties": {
+        "AirportKey": "PHX",
+        "AirportName": "Phoenix Sky Harbor International Airport",
+        "City": "Phoenix, AZ",
+        "State": "AZ",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.232903,
+          40.491501
+        ]
+      },
+      "properties": {
+        "AirportKey": "PIT",
+        "AirportName": "Pittsburgh International Airport",
+        "City": "Pittsburgh, PA",
+        "State": "PA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.186639,
+          30.472718
+        ]
+      },
+      "properties": {
+        "AirportKey": "PNS",
+        "AirportName": "Pensacola International Airport",
+        "City": "Pensacola, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.507004,
+          33.8297
+        ]
+      },
+      "properties": {
+        "AirportKey": "PSP",
+        "AirportName": "Palm Springs International Airport",
+        "City": "Palm Springs, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.425668,
+          41.725038
+        ]
+      },
+      "properties": {
+        "AirportKey": "PVD",
+        "AirportName": "Rhode Island T. F. Green International Airport",
+        "City": "Providence, RI",
+        "State": "RI",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.309303,
+          43.646198
+        ]
+      },
+      "properties": {
+        "AirportKey": "PWM",
+        "AirportName": "Portland International Jetport",
+        "City": "Portland, ME",
+        "State": "ME",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.05699920654295,
+          44.0452995300293
+        ]
+      },
+      "properties": {
+        "AirportKey": "RAP",
+        "AirportName": "Rapid City Regional Airport",
+        "City": "Rapid City, SD",
+        "State": "SD",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7873,
+          35.878659
+        ]
+      },
+      "properties": {
+        "AirportKey": "RDU",
+        "AirportName": "Raleigh-Durham International Airport",
+        "City": "Raleigh/Durham, NC",
+        "State": "NC",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.319702,
+          37.505199
+        ]
+      },
+      "properties": {
+        "AirportKey": "RIC",
+        "AirportName": "Richmond International Airport",
+        "City": "Richmond, VA",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.767998,
+          39.4991
+        ]
+      },
+      "properties": {
+        "AirportKey": "RNO",
+        "AirportName": "Reno Tahoe International Airport",
+        "City": "Reno, NV",
+        "State": "NV",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.975403,
+          37.3255
+        ]
+      },
+      "properties": {
+        "AirportKey": "ROA",
+        "AirportName": "Roanoke\u2013Blacksburg Regional Airport",
+        "City": "Roanoke, VA",
+        "State": "VA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.672401,
+          43.1189
+        ]
+      },
+      "properties": {
+        "AirportKey": "ROC",
+        "AirportName": "Frederick Douglass Greater Rochester International Airport",
+        "City": "Rochester, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.752816,
+          26.534685
+        ]
+      },
+      "properties": {
+        "AirportKey": "RSW",
+        "AirportName": "Southwest Florida International Airport",
+        "City": "Fort Myers, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.190002,
+          32.733601
+        ]
+      },
+      "properties": {
+        "AirportKey": "SAN",
+        "AirportName": "San Diego International Airport",
+        "City": "San Diego, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.469803,
+          29.533701
+        ]
+      },
+      "properties": {
+        "AirportKey": "SAT",
+        "AirportName": "San Antonio International Airport",
+        "City": "San Antonio, TX",
+        "State": "TX",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.19998,
+          32.126591
+        ]
+      },
+      "properties": {
+        "AirportKey": "SAV",
+        "AirportName": "Savannah Hilton Head International Airport",
+        "City": "Savannah, GA",
+        "State": "GA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.839996,
+          34.426201
+        ]
+      },
+      "properties": {
+        "AirportKey": "SBA",
+        "AirportName": "Santa Barbara Municipal Airport",
+        "City": "Santa Barbara, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.316922,
+          41.708304
+        ]
+      },
+      "properties": {
+        "AirportKey": "SBN",
+        "AirportName": "South Bend International Airport",
+        "City": "South Bend, IN",
+        "State": "IN",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.735076,
+          38.1706
+        ]
+      },
+      "properties": {
+        "AirportKey": "SDF",
+        "AirportName": "Louisville Muhammad Ali International Airport",
+        "City": "Louisville, KY",
+        "State": "KY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.310276,
+          47.447943
+        ]
+      },
+      "properties": {
+        "AirportKey": "SEA",
+        "AirportName": "Seattle\u2013Tacoma International Airport",
+        "City": "Seattle, WA",
+        "State": "WA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.374821,
+          37.619806
+        ]
+      },
+      "properties": {
+        "AirportKey": "SFO",
+        "AirportName": "San Francisco International Airport",
+        "City": "San Francisco, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.388596,
+          37.245047
+        ]
+      },
+      "properties": {
+        "AirportKey": "SGF",
+        "AirportName": "Springfield Branson National Airport",
+        "City": "Springfield, MO",
+        "State": "MO",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.826741,
+          32.444747
+        ]
+      },
+      "properties": {
+        "AirportKey": "SHV",
+        "AirportName": "Shreveport Regional Airport",
+        "City": "Shreveport, LA",
+        "State": "LA",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.929188,
+          37.362452
+        ]
+      },
+      "properties": {
+        "AirportKey": "SJC",
+        "AirportName": "Norman Y. Mineta San Jose International Airport",
+        "City": "San Jose, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.001801,
+          18.4394
+        ]
+      },
+      "properties": {
+        "AirportKey": "SJU",
+        "AirportName": "Luis Munoz Marin International Airport",
+        "City": "San Juan, PR",
+        "State": "PR",
+        "Country": "PR",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.979866,
+          40.78886
+        ]
+      },
+      "properties": {
+        "AirportKey": "SLC",
+        "AirportName": "Salt Lake City International Airport",
+        "City": "Salt Lake City, UT",
+        "State": "UT",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.591003,
+          38.6954
+        ]
+      },
+      "properties": {
+        "AirportKey": "SMF",
+        "AirportName": "Sacramento International Airport",
+        "City": "Sacramento, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.869281,
+          33.675063
+        ]
+      },
+      "properties": {
+        "AirportKey": "SNA",
+        "AirportName": "John Wayne Orange County International Airport",
+        "City": "Santa Ana, CA",
+        "State": "CA",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.554359,
+          27.394631
+        ]
+      },
+      "properties": {
+        "AirportKey": "SRQ",
+        "AirportName": "Sarasota Bradenton International Airport",
+        "City": "Sarasota/Bradenton, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.370003,
+          38.748697
+        ]
+      },
+      "properties": {
+        "AirportKey": "STL",
+        "AirportName": "St. Louis Lambert International Airport",
+        "City": "St. Louis, MO",
+        "State": "MO",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.977251,
+          18.337091
+        ]
+      },
+      "properties": {
+        "AirportKey": "STT",
+        "AirportName": "Cyril E. King Airport",
+        "City": "Charlotte Amalie, VI",
+        "State": "VI",
+        "Country": "VI",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.802608,
+          17.701413
+        ]
+      },
+      "properties": {
+        "AirportKey": "STX",
+        "AirportName": "Henry E. Rohlsen Airport",
+        "City": "Christiansted, VI",
+        "State": "VI",
+        "Country": "VI",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1063003540039,
+          43.11119842529297
+        ]
+      },
+      "properties": {
+        "AirportKey": "SYR",
+        "AirportName": "Syracuse Hancock International Airport",
+        "City": "Syracuse, NY",
+        "State": "NY",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.35433,
+          30.401209
+        ]
+      },
+      "properties": {
+        "AirportKey": "TLH",
+        "AirportName": "Tallahassee International Airport",
+        "City": "Tallahassee, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.533203,
+          27.9755
+        ]
+      },
+      "properties": {
+        "AirportKey": "TPA",
+        "AirportName": "Tampa International Airport",
+        "City": "Tampa, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.407401,
+          36.475201
+        ]
+      },
+      "properties": {
+        "AirportKey": "TRI",
+        "AirportName": "Tri-Cities Regional TN/VA Airport",
+        "City": "Bristol/Johnson City/Kingsport, TN",
+        "State": "TN",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.813499,
+          40.276699
+        ]
+      },
+      "properties": {
+        "AirportKey": "TTN",
+        "AirportName": "Trenton Mercer Airport",
+        "City": "Trenton, NJ",
+        "State": "NJ",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.886225,
+          36.197084
+        ]
+      },
+      "properties": {
+        "AirportKey": "TUL",
+        "AirportName": "Tulsa International Airport",
+        "City": "Tulsa, OK",
+        "State": "OK",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.938053,
+          32.115004
+        ]
+      },
+      "properties": {
+        "AirportKey": "TUS",
+        "AirportName": "Tucson International Airport",
+        "City": "Tucson, AZ",
+        "State": "AZ",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.582199,
+          44.741402
+        ]
+      },
+      "properties": {
+        "AirportKey": "TVC",
+        "AirportName": "Cherry Capital Airport",
+        "City": "Traverse City, MI",
+        "State": "MI",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.994003,
+          35.811001
+        ]
+      },
+      "properties": {
+        "AirportKey": "TYS",
+        "AirportName": "McGhee Tyson Airport",
+        "City": "Knoxville, TN",
+        "State": "TN",
+        "Country": "US",
+        "AirportType": "large_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.515839,
+          30.481315
+        ]
+      },
+      "properties": {
+        "AirportKey": "VPS",
+        "AirportName": "Destin-Fort Walton Beach Airport",
+        "City": "Valparaiso, FL",
+        "State": "FL",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.306801,
+          36.281898
+        ]
+      },
+      "properties": {
+        "AirportKey": "XNA",
+        "AirportName": "Northwest Arkansas National Airport",
+        "City": "Fayetteville, AR",
+        "State": "AR",
+        "Country": "US",
+        "AirportType": "medium_airport"
+      }
+    }
+  ]
+}
